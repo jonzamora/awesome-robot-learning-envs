@@ -41,6 +41,7 @@ Feel Free to ⭐️ this repo for future updates 📲
 |                                      [PixMC](https://github.com/ir413/mvp)                                       |    Isaac Gym     |                      ![PixMC](assets/pixmc.png)                      |
 |                                 [SoftGym](https://github.com/Xingyu-Lin/softgym)                                 |   NVIDIA FleX    |                    ![SoftGym](assets/softgym.gif)                    |
 |                              [OmniGibson](https://github.com/StanfordVL/OmniGibson)                              | NVIDIA Omniverse |                ![OmniGibson](assets/omni-gibson.png)                 |
+| [BotsTest AI Lab](https://ai.botstest.com/) | MuJoCo WASM / Rapier3D | Interactive 3D browser workbench (74 robots, 41 tasks) |
 
 ## Notes
 
